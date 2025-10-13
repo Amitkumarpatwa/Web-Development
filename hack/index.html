@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRIKE - Premium Course Platform | CoderArmy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <input type="checkbox" id="dashboardToggle" />
+    <input type="checkbox" id="loginToggle" />
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M3 3L10 12L3 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M14 3L21 12L14 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="hover-span" >Coder Army</span>
+            </a>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#courses">Courses</a>
+                <a href="#contact">Contact Us</a>
+                <a href="#testimonials">Testimonials</a>
+            </div>
+            
+            <div class="nav-actions">
+                <label for="dashboardToggle" class="btn-dashboard" style="cursor: pointer;">Dashboard</label>
+                <label for="loginToggle" class="btn-login" style="cursor: pointer;">Login</label>
+            </div>
+
+            <label for="nav-toggle" class="hamburger" id="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </label>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-blur blur-1"></div>
+        <div class="hero-bg-blur blur-2"></div>
+        <div class="hero-bg-blur blur-3"></div>
+
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-content">
+        
+
+            <h1 class="hero-title">
+                Introducing <span class="gradient-text typing-effect">Strike Platform</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Your Ultimate Gateway to Premium Tech Learning
+            </p>
+
+            <p class="hero-description">
+                Master Data Structures & Algorithms, Generative AI, and ace technical
+                interviews with project-based learning, expert mentorship, and
+                dedicated placement assistance.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="https://rohittnegi.akamai.net.in/new-courses" target="_blank" class="btn-primary" style="text-decoration: none;">
+                    Start Paid Learning
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://www.youtube.com/@CoderArmy9" target="_blank" class="btn-secondary" style="text-decoration: none;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <polygon points="10,8 16,12 10,16" fill="currentColor" />
+                    </svg>
+                    Watch Demo
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3 class="count-animation">500+</h3>
+                    <p>DSA Problems</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3 class="count-animation">50+</h3>
+                    <p>AI Projects</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3 class="count-animation">100%</h3>
+                    <p>Placement Support</p>
+                </div>
+            </div>
+
+            <div class="powered-by">
+                <p>Powered by</p>
+                <a href="https://coderarmy.in" target="_blank" class="coderarmy-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 3L10 12L3 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M14 3L21 12L14 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>CoderArmy.in</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="section-header">
+            <span class="section-tag">What You Get</span>
+            <h2>Comprehensive Learning Experience</h2>
+            <p>Everything you need to become an industry-ready developer</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </div>
+                <h3>Structured DSA & Interview Prep</h3>
+                <p>
+                    Comprehensive curriculum covering all essential data structures and
+                    algorithms with real interview questions from top tech companies.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3>Generative AI Projects & Labs</h3>
+                <p>
+                    Hands-on experience with cutting-edge AI technologies including GPT,
+                    DALL-E, and custom model training.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </div>
+                <h3>Mentor Reviews & Code Feedback</h3>
+                <p>
+                    Get personalized feedback on your code from industry experts and
+                    improve your problem-solving approach.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3>Mock Interviews & Career Guidance</h3>
+                <p>
+                    Practice with realistic mock interviews and receive expert career
+                    guidance to land your dream job.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3>Certificate & Placement Assistance</h3>
+                <p>
+                    Earn industry-recognized certificates and get dedicated support in
+                    securing placements at top companies.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="7" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" />
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h3>Project-Based Learning</h3>
+                <p>
+                    Build real-world projects for your portfolio while learning concepts
+                    through practical implementation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section with Flip Cards -->
+    <section class="section" id="courses">
+        <div class="section-header">
+            <span class="section-tag">Learning Tracks</span>
+            <h2>Choose Your Path to Success</h2>
+            <p>Specialized courses designed for different career goals</p>
+        </div>
+
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-card-inner">
+                    <div class="course-card-front">
+                        <!-- <div class="course-badge">Most Popular</div> -->
+                        <div class="course-image">
+                            <img src="dsaPaid.png" alt="DSA Course">
+                        </div>
+                        <div class="course-content">
+                            <h3>DSA Masterclass</h3>
+                            <p>
+                                Complete data structures and algorithms course with 500+ problems
+                                and interview preparation.
+                            </p>
+                            <ul class="course-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>500+ Practice Problems</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>Company-Specific Questions</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>Weekly Mock Interviews</li>
+                            </ul>
+                            <div class="course-duration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" /><polyline points="12 6 12 12 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>6 Months
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-back">
+                        <div class="course-back-content">
+                            <h3>🎯 Ready to Master DSA?</h3>
+                            <p>Join thousands of students who have cracked interviews at top tech companies with our comprehensive DSA program.</p>
+                            <button class="course-back-btn">Enroll Now →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-card-inner">
+                    <div class="course-card-front">
+                       
+                        <div class="course-image">
+                            <img src="genai_isnfd6.png" alt="AI Course">
+                        </div>
+                        <div class="course-content">
+                            <h3>Generative AI Pro</h3>
+                            <p>
+                                Master the latest AI technologies with hands-on projects using GPT,
+                                DALL-E, and more.
+                            </p>
+                            <ul class="course-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>50+ AI Projects</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>LLM Fine-tuning</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>Production Deployment</li>
+                            </ul>
+                            <div class="course-duration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" /><polyline points="12 6 12 12 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>4 Months
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-back">
+                        <div class="course-back-content">
+                            <h3>🚀 Enter the AI Revolution</h3>
+                            <p>Build cutting-edge AI applications and become an expert in Generative AI with hands-on projects.</p>
+                            <button class="course-back-btn">Enroll Now →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-card-inner">
+                    <div class="course-card-front">
+                        
+                        <div class="course-image">
+                            <img src="web_hooznk.png" alt="Complete Package">
+                        </div>
+                        <div class="course-content">
+                            <h3>Complete Package</h3>
+                            <p>
+                                All-in-one bundle with DSA, AI, System Design, and guaranteed
+                                placement support.
+                            </p>
+                            <ul class="course-features">
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>All Courses Included</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>1-on-1 Mentorship</li>
+                                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>Guaranteed Placement Support</li>
+                            </ul>
+                            <div class="course-duration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" /><polyline points="12 6 12 12 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>12 Months
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-back">
+                        <div class="course-back-content">
+                            <h3>💎 The Ultimate Package</h3>
+                            <p>Get everything you need to land your dream job with our most comprehensive program and dedicated placement support.</p>
+                            <button class="course-back-btn">Enroll Now →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="coderarmy-badge">
+            <p>
+                Learn from the best instructors at
+                <a href="https://coderarmy.in" target="_blank">CoderArmy.in</a>
+            </p>
+        </div>
+    </section>
+   
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <span class="section-tag">Get In Touch</span>
+            <h2>Contact Us</h2>
+            <p>Have questions? We're here to help you start your learning journey</p>
+        </div>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <h2>Let's Connect</h2>
+                <p>Reach out for any queries about our courses, pricing, or admission process. Our team is ready to guide you.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <div><h4>Email</h4><p>support@coderarmy.in</p></div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <div><h4>Phone</h4><p>+91 98765 43210</p></div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="11" r="3" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <div><h4>Address</h4><p>Gurugram, Haryana, India</p></div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group"><label>Your Name</label><input type="text" placeholder="Enter your name" required></div>
+                <div class="form-group"><label>Email Address</label><input type="email" placeholder="Enter your email" required></div>
+                <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your query..." required></textarea></div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Testimonials Section with FAANG Marquee -->
+    <section class="section" id="testimonials">
+        <div class="section-header">
+            <span class="section-tag">Success Stories</span>
+            <h2>What Our Students Say</h2>
+            <p>Join thousands of successful developers from the CoderArmy community</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <p class="testimonial-text">"The DSA course from CoderArmy helped me crack interviews at Google and Amazon. The mentor support was exceptional and the practice problems were exactly what I needed."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RS</div>
+                    <div class="author-info"><h4>Rahul Sharma</h4><p>Software Engineer @ Google</p></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <p class="testimonial-text">"The Generative AI course opened up a completely new career path for me. I'm now working on cutting-edge AI projects at a unicorn startup thanks to CoderArmy."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">PK</div>
+                    <div class="author-info"><h4>Priya Kapoor</h4><p>AI Engineer @ Startup</p></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <p class="testimonial-text">"Best investment in my career! The placement assistance team helped me land 3 offers. The mock interviews prepared me perfectly for the real thing."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AP</div>
+                    <div class="author-info"><h4>Amit Patwa</h4><p>SDE @ Microsoft</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAANG Companies Infinite Marquee -->
+        <div class="companies-marquee">
+            <div class="marquee-content">
+                <div class="company-logo"><span>Google</span></div>
+                <div class="company-logo"><span>Amazon</span></div>
+                <div class="company-logo"><span>Apple</span></div>
+                <div class="company-logo"><span>Netflix</span></div>
+                <div class="company-logo"><span>Meta</span></div>
+                <div class="company-logo"><span>Microsoft</span></div>
+                <div class="company-logo"><span>Tesla</span></div>
+                <div class="company-logo"><span>Uber</span></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="company-logo"><span>Google</span></div>
+                <div class="company-logo"><span>Amazon</span></div>
+                <div class="company-logo"><span>Apple</span></div>
+                <div class="company-logo"><span>Netflix</span></div>
+                <div class="company-logo"><span>Meta</span></div>
+                <div class="company-logo"><span>Microsoft</span></div>
+                <div class="company-logo"><span>Tesla</span></div>
+                <div class="company-logo"><span>Uber</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Career?</h2>
+            <p>Join STRIKE platform and get access to premium courses, expert mentorship, and guaranteed placement support from CoderArmy</p>
+            <div class="cta-buttons">
+                <a href="https://rohittnegi.akamai.net.in/new-courses" target="_blank" class="btn-primary large" style="text-decoration: none;">Start Paid Learning <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                <button class="btn-secondary large">Schedule a Call</button>
+            </div>
+            <p class="cta-note">🎉 Early bird discount: Get 30% off on launch</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 3L10 12L3 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 3L21 12L14 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    <span>Coder Army</span>
+                </div>
+                <p>Empowering developers to achieve their dreams through quality education and mentorship.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" /></svg></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" /><circle cx="4" cy="4" r="2" /></svg></a>
+                    <a href="https://www.youtube.com/@CoderArmy9" target="_blank" class="social-link" aria-label="Youtube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" /><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" /></svg></a>
+                    <a href="#" class="social-link" aria-label="Github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" /></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Platform</h4>
+                <ul><li><a href="#courses">DSA Course</a></li><li><a href="#courses">Generative AI</a></li><li><a href="#features">Mock Interviews</a></li><li><a href="#features">Placement Support</a></li></ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul><li><a href="https://coderarmy.in" target="_blank">Documentation</a></li><li><a href="https://coderarmy.in" target="_blank">Blog</a></li><li><a href="https://coderarmy.in" target="_blank">Community</a></li><li><a href="#testimonials">Success Stories</a></li></ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul><li><a href="#about">About Us</a></li><li><a href="https://coderarmy.in/hackathon" target="_blank">Hackathon</a></li><li><a href="#contact">Contact</a></li><li><a href="https://coderarmy.in" target="_blank">Privacy Policy</a></li></ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 CoderArmy. All rights reserved.</p>
+            <p>Designed with ❤️ for CoderArmy HTML/CSS Hackathon | Visit: <a href="https://coderarmy.in" target="_blank">coderarmy.in</a></p>
+        </div>
+    </footer>
+    
+    <!-- Enhanced Login Page -->
+    <div class="login-page">
+        <div class="login-bg-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="login-container">
+            <label for="loginToggle" class="login-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </label>
+            <div class="login-header">
+                <div class="login-logo">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 3L10 12L3 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M14 3L21 12L14 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Coder Army</span>
+                </div>
+                <h2>Welcome Back!</h2>
+                <p>Sign in to your account to continue your learning journey</p>
+            </div>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required />
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required />
+                </div>
+                <div class="login-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot password?</a>
+                </div>
+                <button type="submit" class="login-btn">Sign In</button>
+            </form>
+        </div>
+    </div>
+   
+</body>
+</html>
